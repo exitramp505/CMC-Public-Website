@@ -1,0 +1,25 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="robots" content="noindex,nofollow,noarchive">
+  <meta name="referrer" content="no-referrer">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Private invitation | Church Multiplication Collective</title>
+  <style>body{font:18px/1.6 system-ui;background:#faf6ee;color:#232f2c;margin:12vh auto;max-width:34em;padding:20px}a{color:#89401b}</style>
+</head>
+<body>
+  <main>
+    <strong>Church Multiplication Collective</strong>
+    <p id="note" role="status">Open the full link from your invitation to continue.</p>
+    <a href="mailto:george@openbibleeast.org">Ask for help</a>
+  </main>
+  <script>
+    // Keep the invitation out of request logs and referrers. Only Pathway validates it.
+    if (/^#[a-f0-9]{48}$/.test(location.hash)) {
+      document.querySelector('#note').textContent = 'Opening your private registration…';
+      location.replace('https://pathway.openbiblecmc.org/east-registration.html' + location.hash);
+    }
+  </script>
+</body>
+</html>
