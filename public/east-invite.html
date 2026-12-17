@@ -16,11 +16,11 @@
   </main>
   <script>
     // Keep the invitation out of request logs and referrers. Only Pathway validates it.
-    if (/^#[a-f0-9]{48}$/.test(location.hash)) {
+    if (/^#[a-f0-9]{48}(?:[.][A-Za-z0-9-]{1,60})?$/.test(location.hash)) {
       document.querySelector('#note').textContent = 'Opening your private registration…';
       const pathway = ['openbiblecmc.org','www.openbiblecmc.org'].includes(location.hostname)
         ? 'https://pathway.openbiblecmc.org'
-        : 'https://6b2332a275375553526891b8--cmc-pathway.netlify.app';
+        : 'https://6b2400c0d83a4f2a898992fc--cmc-pathway.netlify.app';
       location.replace(pathway + '/east-registration.html' + location.hash);
     }
   </script>
